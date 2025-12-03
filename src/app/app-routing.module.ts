@@ -8,6 +8,9 @@ import { AdminScreenComponent } from './screens/admin-screen/admin-screen.compon
 import { AlumnosScreenComponent } from './screens/alumnos-screen/alumnos-screen.component';
 import { HomeScreenComponent } from './screens/home-screen/home-screen.component';
 import { MaestrosScreenComponent } from './screens/maestros-screen/maestros-screen.component';
+import { GraficasScreenComponent } from './screens/graficas-screen/graficas-screen.component';
+import { RegistroMateriasScreenComponent } from './screens/registro-materias-screen/registro-materias-screen.component';
+import { ListaMateriasScreenComponent } from './screens/lista-materias-screen/lista-materias-screen.component';
 
 const routes: Routes = [
   {
@@ -17,6 +20,9 @@ const routes: Routes = [
       { path: '', redirectTo: 'login', pathMatch: 'full' },
       { path: 'login', component: LoginScreenComponent },
       { path: 'registro-usuarios', component: RegistroUsuariosScreenComponent },
+      { path: 'registro-usuarios/:rol/:id', component: RegistroUsuariosScreenComponent },
+      { path: 'registro-materias/:id', component: RegistroMateriasScreenComponent }
+
     ]
   },
   {
@@ -24,12 +30,15 @@ const routes: Routes = [
     component: DashboardLayoutComponent,
     children: [
       { path: 'home', component: HomeScreenComponent },
-      { path: 'administrador', component: AdminScreenComponent }, // Keep legacy route
+      { path: 'administrador', component: AdminScreenComponent },
       { path: 'alumnos', component: AlumnosScreenComponent },
-      { path: 'maestros', component: MaestrosScreenComponent }
+      { path: 'maestros', component: MaestrosScreenComponent },
+      { path: 'graficas', component: GraficasScreenComponent },
+      { path: 'registro-materias', component: RegistroMateriasScreenComponent },
+      { path: 'registro-materias/:id', component: RegistroMateriasScreenComponent },
+      { path: 'lista-materias', component: ListaMateriasScreenComponent },
     ]
   },
-  // fallback route
   { path: '**', redirectTo: 'login' }
 ];
 

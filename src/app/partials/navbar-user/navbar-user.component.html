@@ -23,10 +23,13 @@
         <span class="material-icons">bar_chart</span>
         <span>Gráficas</span>
       </li>
-      <li *ngIf="canSeeTeacherItems()" routerLink="/materias" routerLinkActive="active"
-        class="scoop-navbar-item">
+      <li *ngIf="isAdmin()" routerLink="/registro-materias" routerLinkActive="active" class="scoop-navbar-item">
         <span class="material-icons">library_books</span>
-        <span>Materias</span>
+        <span>Registro de materias</span>
+      </li>
+      <li *ngIf="canSeeTeacherItems()" routerLink="/lista-materias" routerLinkActive="active" class="scoop-navbar-item">
+        <span class="material-icons">list</span>
+        <span>Lista de materias</span>
       </li>
       <li *ngIf="canSeeTeacherItems()" routerLink="/eventos-academicos" routerLinkActive="active"
         class="scoop-navbar-item">
@@ -83,10 +86,15 @@
           <span class="material-icons">bar_chart</span>
           <span>Gráficas</span>
         </li>
-        <li *ngIf="canSeeTeacherItems()" routerLink="/materias" routerLinkActive="active"
-          class="scoop-navbar-item" (click)="closeSidebar()">
+        <li *ngIf="isAdmin()" routerLink="/registro-materias" routerLinkActive="active" class="scoop-navbar-item"
+          (click)="closeSidebar()">
           <span class="material-icons">library_books</span>
-          <span>Materias</span>
+          <span>Registro de materias</span>
+        </li>
+        <li *ngIf="canSeeTeacherItems()" routerLink="/lista-materias" routerLinkActive="active" class="scoop-navbar-item"
+          (click)="closeSidebar()">
+          <span class="material-icons">list</span>
+          <span>Lista de materias</span>
         </li>
         <li *ngIf="canSeeTeacherItems()" routerLink="/eventos-academicos" routerLinkActive="active"
           class="scoop-navbar-item" (click)="closeSidebar()">

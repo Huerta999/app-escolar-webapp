@@ -1,0 +1,218 @@
+.wrapper {
+  margin: 0;
+  min-height: 100vh;
+  width: 100%;
+  background-image: url('/assets/images/fondo-school-claro.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(16px, 3vw, 28px) 0;
+}
+
+body {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.role-card {
+  width: min(100%, 980px);
+  margin-inline: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 24px rgba(0, 0, 0, 0.08);
+  padding: clamp(10px, 3vw, 24px);
+}
+
+.title-card {
+  width: 100%;
+  font-family: Nexa-Bold, Arial, sans-serif;
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  margin-bottom: 0.25rem;
+  color: #231F20;
+}
+
+.subtitle-card {
+  width: 100%;
+  font-family: Nexa-Light, Arial, sans-serif;
+  font-size: clamp(1rem, 0.8rem + 0.5vw, 1.25rem);
+  color: #000000;
+  margin-top: 0.25rem;
+}
+
+.forms-area {
+  width: min(100%, 980px);
+  margin-inline: auto;
+}
+
+.form-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  padding: clamp(16px, 3vw, 32px);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+form {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+mat-form-field {
+  width: 100% !important;
+}
+
+@media (max-width: 700px) {
+  .form-card {
+    padding: 16px;
+  }
+}
+
+.section-registro {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.body-registro {
+  width: min(100%, 980px);
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card-registro-usuario {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.title-user {
+  font-family: Nexa-Bold, Arial, sans-serif;
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  letter-spacing: 2px;
+  color: #231F20;
+  text-transform: capitalize;
+  margin: 0;
+}
+
+form {
+  width: min(100%, 980px);
+  margin-inline: auto;
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+mat-form-field {
+  width: 100% !important;
+}
+
+.dias {
+  width: 100%;
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.dias-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+.horario {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.horario mat-form-field {
+  width: 50% !important;
+}
+
+.error {
+  font-size: 13px;
+  color: #E84150;
+  font-family: Nexa, Arial, sans-serif;
+}
+
+.section-buttons {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 0 3rem 0;
+  gap: 1rem;
+}
+
+.btn-primary {
+  width: 208px;
+  height: 48px;
+  background-color: #0092B8 !important;
+  border-color: #0092B8 !important;
+  border-radius: 8px !important;
+  text-align: center;
+  font-family: Nexa-Bold;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: #017895 !important;
+  border-color: #017895 !important;
+}
+
+.btn-danger {
+  width: 208px;
+  height: 48px;
+  border-radius: 8px !important;
+  text-align: center;
+  font-family: Nexa-Bold;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: #FFFFFF;
+}
+
+@media (max-width: 700px) {
+
+  .body-registro {
+    width: 100%;
+    padding-inline: 12px;
+  }
+
+  form {
+    width: 100%;
+  }
+
+  .horario {
+    flex-direction: column;
+  }
+
+  .horario mat-form-field {
+    width: 100% !important;
+  }
+
+  .section-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-primary,
+  .btn-danger {
+    width: 100%;
+  }
+}
