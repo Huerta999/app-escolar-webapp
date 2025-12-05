@@ -63,7 +63,7 @@ export class FacadeService {
       username: username,
       password: password
     }
-    return this.http.post<any>(`${environment.url_api}/login/`,data);
+return this.http.post<any>(environment.url_api.replace(/\/+$/, '') + '/login/', data);
   }
 
   //Cerrar sesión
